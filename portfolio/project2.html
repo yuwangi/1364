@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web 数据看板 - 项目详情</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="../index.html">首页</a></li>
+                    <li><a href="../about.html">关于我</a></li>
+                    <li><a href="index.html" class="active">作品集</a></li>
+                    <li><a href="../contact.html">联系我</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <div style="margin-bottom: 20px;">
+                <a href="index.html" style="color: var(--text-muted); text-decoration: none; display: flex; align-items: center; gap: 5px;">
+                    &larr; 返回作品集
+                </a>
+            </div>
+
+            <h1>Web 数据看板</h1> 
+            
+            <div style="margin-bottom: 30px; border-radius: var(--border-radius); overflow: hidden; box-shadow: var(--shadow-md);">
+                <div style="width: 100%; height: 300px; background-color: #e0e0e0; display: flex; align-items: center; justify-content: center; color: #666;">
+                    项目详情图
+                </div>
+            </div>
+
+            <h2>项目描述</h2>
+            <p>“Web 数据看板”是一个面向企业用户的高级分析工具。它将复杂的业务数据转化为直观的图表和图形，帮助决策者实时监控关键绩效指标（KPI）并发现趋势。</p>
+            
+            <h3>使用的技术栈</h3>
+            <ul style="padding-left: 20px; margin-bottom: 20px; color: var(--text-muted);">
+                <li>Vue.js (前端框架)</li>
+                <li>D3.js / ECharts (数据可视化)</li>
+                <li>Node.js (后端 API)</li>
+            </ul>
+
+            <h3>核心功能</h3>
+            <ol style="padding-left: 20px; line-height: 1.8; color: var(--text-muted);">
+                <li><strong>实时数据流</strong>：通过 WebSocket 实现毫秒级数据更新。</li>
+                <li><strong>交互式图表</strong>：支持缩放、拖拽和多维数据筛选。</li>
+                <li><strong>自定义报表</strong>：用户可拖拽组件自定义看板布局并导出报告。</li>
+            </ol>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 我的个人主页. 保留所有权利.</p>
+    </footer>
+
+</body>
+</html>
